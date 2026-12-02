@@ -1,0 +1,1 @@
+ciao, leggi questo prima di iniziare a lavorare!
